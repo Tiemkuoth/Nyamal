@@ -1,0 +1,19 @@
+name = "nyamal-ai"
+main = "worker/index.js"
+compatibility_date = "2026-12-02"
+
+[assets]
+directory = "./static"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/telegram/*", "/dashboard", "/dashboard.html"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nyamal-ai"
+database_id = "d3e1c4c6-3355-4ff1-af5a-b46d76138dc4"
+
+[ai]
+binding = "AI"
+
+[triggers]
+crons = ["* * * * *", "0 */6 * * *"]
